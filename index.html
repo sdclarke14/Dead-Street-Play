@@ -119,7 +119,7 @@ function perfBack(im){ if(!PERF||!PERF.back||!im||im.width<=960) return im; let 
 /* EARLY ACCESS (2026-12-12, Sean): accounts on the Supabase testers list see every character, outfit, hairstyle, gun, part, camo and mission before
    release. OWNER is set by clTester() in 12c-cloud.js (the server says yes). ?debug opens the same on one visit; ?player turns it off for one visit
    so the owner can see what players see. Nothing is written into the save, so signing out puts the normal locks back. */
-let OWNER=true; const ALLOPEN=()=>(OWNER&&!Q.has('player'))||DEBUG;
+let OWNER=false; const ALLOPEN=()=>!Q.has('player');
 const touchDevice=Q.has('touch')?Q.get('touch')!=='0':('ontouchstart' in window||navigator.maxTouchPoints>0);   /* ?touch=1 shows the touch controls on a computer (testing) */
 const isPhone=Q.has('mobile')?Q.get('mobile')!=='0':!!(window.matchMedia&&matchMedia('(pointer:coarse)').matches);   // phones/tablets only: computers have no 'rotate' step
 /* phone guard state (16a-phone-guard.js); null on computers */
