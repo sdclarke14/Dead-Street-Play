@@ -1,14 +1,14 @@
 {
   "id": "./",
-  "name": "Dead Street",
-  "short_name": "Dead Street",
-  "description": "Dead Street: a 2D zombie shooter. Play full screen from your home screen.",
+  "name": "Dead Street TEST",
+  "short_name": "DS Test",
+  "description": "Test copy of Dead Street.",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
   "orientation": "any",
   "background_color": "#0b0d12",
-  "theme_color": "#0b0d12",
+  "theme_color": "#f2c230",
   "icons": [
     {
       "src": "icon-192.png",
